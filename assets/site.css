@@ -34,3 +34,5 @@ html.has-image-dialog{overflow:hidden}.comparison-dialog{width:min(1120px,calc(1
 @media(max-width:900px){.hero-copy h1{font-size:clamp(42px,7.2vw,65px)}.hero-grid{min-height:0}.hero-visual-top{font-size:9px}}
 @media(max-width:640px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-copy h1{font-size:clamp(44px,11vw,70px)}.header .brand img{width:49px;height:49px}.header .brand b{font-size:18px}.header .brand small{letter-spacing:.13em}.nav-wrap{gap:12px}.hero-brand-plate{max-width:340px}.footer-top .brand img{width:58px;height:58px}}
 @media(max-width:360px){.nav-wrap{width:calc(100% - 28px)}.header .brand{gap:8px}.header .brand b{font-size:16px}.menu-toggle{gap:7px;padding-inline:10px}}
+
+.article-cover{margin:0 auto 2rem}.article-cover img{width:100%;height:auto;border-radius:1rem;display:block}

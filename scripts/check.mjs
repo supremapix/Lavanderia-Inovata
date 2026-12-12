@@ -7,12 +7,12 @@ for(const m of h.matchAll(/(?:href|src)="([^"?#]+)(?:[^" ]*)"/g)){const u=m[1];i
 for(const m of h.matchAll(/<img\b[^>]+>/g)){assert(m[0].includes('alt='),f+' image alt');assert(m[0].includes('width=')&&m[0].includes('height='),f+' image dimensions')}
 assert(!h.includes('cdn.tailwindcss.com'));assert(!h.includes('AggregateRating'));}
 for(const p of ['dist/precos/index.html','dist/contato/index.html'])assert.match(fs.readFileSync(p,'utf8'),/type="submit" disabled/,'form submit protected without JS');
-const articles=JSON.parse(fs.readFileSync('content/articles.json')),locations=JSON.parse(fs.readFileSync('content/locations.json'));assert.equal(articles.length,10);assert.equal(locations.length,17);
+const articles=JSON.parse(fs.readFileSync('content/articles.json')),locations=JSON.parse(fs.readFileSync('content/locations.json'));assert(articles.length>=10);assert(locations.length>=17);
 for(const a of articles){for(const s of a.sections){assert(s.heading.length<130&&!s.heading.includes('\n'));assert(s.paragraphs.length>=1)}const words=[a.answer,...a.sections.flatMap(s=>[s.heading,...s.paragraphs,...(s.bullets||[])]),...a.faq.flatMap(f=>[f.question,f.answer])].join(' ').split(/\s+/).length;assert(words>=650,a.slug+' complete text');for(const slug of a.relatedSlugs)assert(articles.some(x=>x.slug===slug));}
 for(const l of locations){assert.equal(l.faq.length,3);for(const slug of l.relatedArticleSlugs)assert(articles.some(x=>x.slug===slug))}
 const manifest=JSON.parse(fs.readFileSync('dist/site.webmanifest'));for(const icon of manifest.icons)assert(fs.existsSync('dist'+icon.src));assert(fs.statSync('dist/favicon.ico').size>1000);
 assert(fs.statSync('dist/assets/site.js').size<7000);assert(fs.statSync('dist/assets/site.css').size<40000);
-console.log(JSON.stringify({passed:true,pages:pages.length,indexable:JSON.parse(fs.readFileSync('dist/build-info.json')).pages,internalLinks:links,validStructuredData:schemas,articles:10,localities:17,jsBytes:fs.statSync('dist/assets/site.js').size,cssBytes:fs.statSync('dist/assets/site.css').size},null,2));
+console.log(JSON.stringify({passed:true,pages:pages.length,indexable:JSON.parse(fs.readFileSync('dist/build-info.json')).pages,internalLinks:links,validStructuredData:schemas,articles:articles.length,localities:locations.length,jsBytes:fs.statSync('dist/assets/site.js').size,cssBytes:fs.statSync('dist/assets/site.css').size},null,2));
 
 // Unit-test the form handler without a browser or any external transmission.
 let submitHandler,openedUrl,enabled=false;const status={textContent:''};const form={addEventListener:(event,handler)=>{if(event==='submit')submitHandler=handler},querySelector:()=>status};

@@ -682,5 +682,77 @@
    "lavagem-de-uniformes-roupas-de-trabalho-osasco",
    "lavagem-de-tenis-osasco-cuidados"
   ]
+ },
+ {
+  "slug": "osasco-bela-vista",
+  "name": "Bela Vista",
+  "city": "Osasco",
+  "intro": "Mora no Bela Vista, em Osasco, e quer resolver lavagem, passadoria e peças de casa sem atravessar a cidade? Conte quais itens precisam de cuidado e consulte a coleta pelo CEP. A unidade da Inovata fica na Av. César Abraão, 209, em Osasco.",
+  "planningTitle": "Cortinas e tapetes do Bela Vista avaliados peça por peça",
+  "planningParagraphs": [
+   "No Bela Vista, bairro residencial próximo do Centro de Osasco, muita gente aproveita a faxina de fim de ano ou a troca de estação para lavar cortinas e tapetes que passaram meses acumulando poeira. Antes de desmontar tudo de uma vez, escolha um ambiente por vez e anote medidas e quantidades de cada peça.",
+   "Para cortinas, fotografe a etiqueta, o forro e o tipo de fixação, se é trilho, varão ou argolas. Para tapetes, meça largura e comprimento e fotografe frente, verso e manchas. Essas informações agilizam o orçamento e evitam idas e vindas com volumes grandes.",
+   "A coleta no Bela Vista depende de consulta pelo CEP, volume e agenda. Valor, taxa e janela são confirmados antes do agendamento, e você também pode levar as peças à unidade na Av. César Abraão, 209, em Osasco."
+  ],
+  "checklist": [
+   "Anote medidas de cortinas e tapetes.",
+   "Fotografe etiquetas, forros e manchas.",
+   "Escolha um ambiente por vez para o pedido.",
+   "Confirme CEP, coleta, valor e prazo."
+  ],
+  "faq": [
+   {
+    "question": "Há uma filial da Inovata no Bela Vista?",
+    "answer": "A unidade informada fica na Av. César Abraão, 209, em Osasco. Esta página orienta pedidos de quem está no Bela Vista; a coleta depende de consulta pelo CEP."
+   },
+   {
+    "question": "Posso lavar cortinas e tapetes no mesmo pedido?",
+    "answer": "Sim. Informe medidas e envie fotos de cada peça para a equipe avaliar tecidos e materiais diferentes e confirmar valor e prazo do conjunto."
+   },
+   {
+    "question": "Vocês lavam cortina blackout de quem mora no Bela Vista?",
+    "answer": "A avaliação do blackout considera revestimento, forro e etiqueta. Envie fotos do verso da cortina e as medidas para confirmar o processo indicado antes do agendamento."
+   }
+  ],
+  "relatedArticleSlugs": [
+   "lavagem-de-cortinas-em-osasco-guia-completo",
+   "lavagem-de-tapetes-em-osasco-guia-completo"
+  ]
+ },
+ {
+  "slug": "osasco-cipava",
+  "name": "Cipava",
+  "city": "Osasco",
+  "intro": "Está no Cipava, em Osasco, e precisa de lavanderia para as roupas da semana, edredons ou peças especiais? Envie a lista de itens e consulte a coleta pelo CEP. A unidade da Inovata fica na Av. César Abraão, 209, em Osasco.",
+  "planningTitle": "Edredons e roupas da semana organizados no Cipava",
+  "planningParagraphs": [
+   "Quem mora no Cipava costuma concentrar a lavanderia no fim de semana, quando edredons, cobertores e roupas de trabalho disputam o mesmo tempo livre. Separar um lote com as peças da semana e outro com os itens volumosos ajuda a equipe a confirmar prazos realistas para cada grupo.",
+   "Para edredons e cobertores, informe o tamanho de cada peça e o tipo de enchimento, com foto da etiqueta. Para as roupas, separe o que é só passadoria do que precisa lavar e passar, e avise sobre manchas e peças delicadas que pedem avaliação individual.",
+   "A coleta no Cipava depende de consulta pelo CEP, volume e agenda. Valor, taxa e janela são confirmados antes do agendamento, sem promessa genérica; a unidade na Av. César Abraão, 209, em Osasco, recebe quem prefere levar pessoalmente."
+  ],
+  "checklist": [
+   "Separe roupas da semana e itens volumosos.",
+   "Informe tamanho e enchimento dos edredons.",
+   "Fotografe etiquetas e manchas.",
+   "Confirme CEP, coleta, valor e prazo."
+  ],
+  "faq": [
+   {
+    "question": "Há uma filial da Inovata no Cipava?",
+    "answer": "A unidade informada fica na Av. César Abraão, 209, em Osasco. Esta página orienta pedidos de quem está no Cipava; a coleta depende de consulta pelo CEP."
+   },
+   {
+    "question": "Posso enviar edredons junto com as roupas da semana?",
+    "answer": "Sim. Liste os itens por grupo e informe tamanho e enchimento dos edredons para a equipe confirmar valor e prazos de cada serviço antes do agendamento."
+   },
+   {
+    "question": "A passadoria pode ser pedida separada da lavagem no Cipava?",
+    "answer": "Pode. Informe quais peças já estão lavadas, a quantidade e o tecido para confirmar o orçamento de passadoria e a apresentação em cabide ou dobrada."
+   }
+  ],
+  "relatedArticleSlugs": [
+   "lavagem-de-edredons-cortinas-tapetes-osasco",
+   "passadoria-de-roupas-perto-de-mim-osasco"
+  ]
  }
 ]

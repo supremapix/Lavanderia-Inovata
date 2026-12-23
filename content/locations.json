@@ -754,5 +754,77 @@
    "lavagem-de-edredons-cortinas-tapetes-osasco",
    "passadoria-de-roupas-perto-de-mim-osasco"
   ]
+ },
+ {
+  "checklist": [
+   "Separe roupas da semana e itens volumosos.",
+   "Informe tamanho e enchimento dos edredons.",
+   "Fotografe etiquetas e manchas.",
+   "Confirme CEP, coleta, valor e prazo."
+  ],
+  "city": "Osasco",
+  "faq": [
+   {
+    "answer": "A unidade informada fica na Av. César Abraão, 209, em Osasco. Esta página orienta pedidos de quem está no Santa Maria; a coleta depende de consulta pelo CEP.",
+    "question": "Há uma filial da Inovata no Santa Maria?"
+   },
+   {
+    "answer": "Sim. Liste cada grupo com quantidades e fotos das etiquetas: os prazos podem ser diferentes, e a equipe confirma o retorno de cada grupo antes do agendamento.",
+    "question": "Posso enviar edredons e roupas no mesmo pedido?"
+   },
+   {
+    "answer": "Envie o CEP, a relação de peças e o número de volumes pelo WhatsApp. A equipe informa disponibilidade, valor e prazo antes de agendar.",
+    "question": "Como confirmar o leva e traz no Santa Maria?"
+   }
+  ],
+  "intro": "Mora no Santa Maria, em Osasco, e quer resolver a lavagem das roupas, dos edredons e das peças de casa com uma lavanderia de verdade? Envie a lista de itens e consulte a coleta pelo CEP. A unidade da Inovata fica na Av. César Abraão, 209, em Osasco.",
+  "name": "Santa Maria",
+  "planningParagraphs": [
+   "No Santa Maria, bairro residencial de Osasco com muitas casas e famílias que trabalham fora o dia todo, a lavanderia costuma acumular para o fim de semana. Separar um lote com as roupas de uso diário e outro com edredons e cobertores ajuda a equipe a confirmar prazos diferentes para cada grupo, sem segurar as peças que você usa toda semana.",
+   "Para os edredons, informe tamanho e tipo de enchimento, com foto da etiqueta. Para as roupas, separe o que precisa só de passadoria do que precisa lavar e passar, e avise sobre manchas, botões soltos e peças delicadas que pedem avaliação individual antes do processo.",
+   "A coleta no Santa Maria depende de consulta pelo CEP, volume e agenda. Valor, eventual taxa e janela são confirmados antes do agendamento, sem promessa genérica; quem preferir pode levar as peças à unidade na Av. César Abraão, 209, em Osasco."
+  ],
+  "planningTitle": "Roupas da semana e edredons organizados no Santa Maria",
+  "relatedArticleSlugs": [
+   "lavagem-de-edredons-em-osasco-guia-completo",
+   "lavanderia-delivery-em-osasco-guia-completo"
+  ],
+  "slug": "osasco-santa-maria"
+ },
+ {
+  "checklist": [
+   "Conte uniformes e roupas por pessoa.",
+   "Avise a próxima data de uso das peças.",
+   "Diferencie lavagem de passadoria no pedido.",
+   "Confirme CEP, coleta, valor e prazo."
+  ],
+  "city": "Osasco",
+  "faq": [
+   {
+    "answer": "A unidade informada fica na Av. César Abraão, 209, em Osasco. Esta página orienta pedidos de quem está no Padroeira; a coleta depende de consulta pelo CEP.",
+    "question": "Há uma filial da Inovata no Padroeira?"
+   },
+   {
+    "answer": "Sim. Informe quantidades, tecidos e a data em que os uniformes precisam estar prontos para a equipe avaliar as peças e confirmar valor e prazo antes do agendamento.",
+    "question": "Vocês lavam uniformes de quem mora no Padroeira?"
+   },
+   {
+    "answer": "A Inovata oferece passadoria. Informe quantidade, tecido e estado das peças pelo WhatsApp para confirmar o orçamento e as condições de recebimento.",
+    "question": "Posso pedir só passadoria das roupas de trabalho?"
+   }
+  ],
+  "intro": "Está no Padroeira, em Osasco, e precisa de lavanderia para uniformes, roupas de trabalho e peças da família? Monte a sua lista, consulte a coleta pelo CEP e confirme tudo antes de agendar. A unidade da Inovata fica na Av. César Abraão, 209, em Osasco.",
+  "name": "Padroeira",
+  "planningParagraphs": [
+   "No Padroeira, bairro populoso da zona sul de Osasco, muita gente depende de uniforme e roupa de trabalho pronta em dia certo da semana. Ao montar o pedido, comece pela próxima data de uso de cada peça e informe essa data no atendimento, para a equipe confirmar um prazo realista antes de você separar tudo.",
+   "Conte as peças por pessoa e por categoria, como camisas, calças e jalecos, e diferencie o que é só passadoria do que precisa de lavagem completa. Manchas de graxa, tinta ou alimentos devem ser avisadas com o histórico do que já foi aplicado, porque tentativas caseiras mudam a avaliação da peça.",
+   "A coleta no Padroeira depende de consulta pelo CEP, volume e agenda. Valor, eventual taxa e janela são confirmados antes do agendamento; a unidade na Av. César Abraão, 209, em Osasco, também recebe quem prefere levar e retirar pessoalmente."
+  ],
+  "planningTitle": "Uniformes e roupas de trabalho sem correria no Padroeira",
+  "relatedArticleSlugs": [
+   "lavagem-de-uniformes-roupas-de-trabalho-osasco",
+   "lavanderia-delivery-em-osasco-guia-completo"
+  ],
+  "slug": "osasco-padroeira"
  }
 ]

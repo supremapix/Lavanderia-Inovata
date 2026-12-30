@@ -826,5 +826,77 @@
    "lavanderia-delivery-em-osasco-guia-completo"
   ],
   "slug": "osasco-padroeira"
+ },
+ {
+  "checklist": [
+   "Separe roupas da semana das peças especiais.",
+   "Fotografe etiquetas de vestidos, ternos e couro.",
+   "Informe a data do próximo uso das peças especiais.",
+   "Confirme CEP, coleta, valor e prazo."
+  ],
+  "city": "Osasco",
+  "faq": [
+   {
+    "answer": "Não. A unidade informada fica na Av. César Abraão, 209, em Osasco. Esta página orienta pedidos de quem está no Helena Maria; a coleta depende de consulta pelo CEP.",
+    "question": "Há uma filial da Inovata no Helena Maria?"
+   },
+   {
+    "answer": "Sim. Envie fotos da peça e da etiqueta pelo WhatsApp: a equipe avalia tecido, estrutura e estado, indica o processo, que pode incluir lavagem a seco sob avaliação, e confirma valor e prazo antes do agendamento.",
+    "question": "Vocês avaliam vestido de festa e terno de quem mora no Helena Maria?"
+   },
+   {
+    "answer": "Envie o CEP, a relação de peças e o número de volumes pelo WhatsApp. A equipe informa disponibilidade, valor e prazo antes de agendar.",
+    "question": "Como confirmar o leva e traz no Helena Maria?"
+   }
+  ],
+  "intro": "Mora no Helena Maria, em Osasco, e precisa de lavanderia para as roupas da família, peças de festa e itens de casa? Monte a sua lista, consulte a coleta pelo CEP e confirme tudo antes de agendar. A unidade da Inovata fica na Av. César Abraão, 209, em Osasco.",
+  "name": "Helena Maria",
+  "planningParagraphs": [
+   "No Helena Maria, bairro residencial populoso da zona norte de Osasco, a rotina de quem trabalha fora e cuida da casa faz a lavanderia acumular em dois grupos bem diferentes: as roupas de uso diário da família e as peças que quase ninguém tem coragem de lavar em casa, como vestido de festa, terno e jaqueta de couro. Separar esses dois grupos no pedido é o primeiro passo para cada um receber o processo certo.",
+   "Para as peças especiais, fotografe etiqueta, bordados, forro e manchas, e avise a data do próximo uso, como a festa ou o evento em que a roupa será usada. Peças especiais passam por avaliação individual, que pode indicar lavagem a seco sob avaliação, e o prazo é confirmado a partir dessa avaliação, nunca por promessa genérica. Para as roupas da semana, diferencie o que é lavagem completa do que é só passadoria.",
+   "A coleta no Helena Maria depende de consulta pelo CEP, volume e agenda. Valor, eventual taxa e janela são confirmados antes do agendamento, sem promessa automática; quem preferir pode levar as peças à unidade na Av. César Abraão, 209, em Osasco. Esta página orienta pedidos de quem está no bairro: a Inovata não tem filial no Helena Maria."
+  ],
+  "planningTitle": "Peças especiais e rotina da família organizadas no Helena Maria",
+  "relatedArticleSlugs": [
+   "lavagem-de-pecas-especiais-lavagem-a-seco-osasco",
+   "lavanderia-delivery-em-osasco-guia-completo"
+  ],
+  "slug": "osasco-helena-maria"
+ },
+ {
+  "checklist": [
+   "Conte cobertores e mantas por tamanho.",
+   "Informe material e tempo guardado de cada peça.",
+   "Fotografe etiquetas e manchas de umidade.",
+   "Confirme CEP, coleta, valor e prazo."
+  ],
+  "city": "Osasco",
+  "faq": [
+   {
+    "answer": "Não. A unidade informada fica na Av. César Abraão, 209, em Osasco. Esta página orienta pedidos de quem está no Santo Antônio; a coleta depende de consulta pelo CEP.",
+    "question": "Há uma filial da Inovata no Santo Antônio?"
+   },
+   {
+    "answer": "Sim. Informe tamanho, material e quantidade de cada peça: cobertores e mantas são avaliados antes da confirmação de valor e prazo, e a equipe orienta sobre a secagem completa de cada material.",
+    "question": "Vocês lavam cobertores pesados de quem mora no Santo Antônio?"
+   },
+   {
+    "answer": "Envie o CEP, a relação de peças e o número de volumes pelo WhatsApp. A equipe informa disponibilidade, valor e prazo antes de agendar.",
+    "question": "Como confirmar o leva e traz no Santo Antônio?"
+   }
+  ],
+  "intro": "Está no Santo Antônio, em Osasco, e quer deixar cobertores, mantas e edredons prontos sem travar a máquina de casa? Envie a lista de peças e consulte a coleta pelo CEP. A unidade da Inovata fica na Av. César Abraão, 209, em Osasco.",
+  "name": "Santo Antônio",
+  "planningParagraphs": [
+   "No Santo Antônio, bairro residencial de Osasco com muitas famílias e casas com rotina intensa, cobertores e mantas costumam sair do armário só quando a frente fria chega, e é aí que aparece o problema: peça guardada por meses com cheiro de mofo, mancha de umidade e peso que a máquina doméstica não comporta. Antecipar a lavagem antes do frio apertar evita correria e garante prazo confirmado com calma.",
+   "Ao montar o pedido, conte as peças por tamanho, de solteiro a king, e informe o material de cada uma, com foto da etiqueta quando houver. Mantas de fleece e microfibra, cobertores de fibra sintética e peças de lã não passam pelo mesmo processo, e a secagem completa de cada grupo pode ter prazo diferente, o que a equipe confirma antes do agendamento.",
+   "A coleta no Santo Antônio depende de consulta pelo CEP, volume e agenda. Valor, eventual taxa e janela são confirmados antes do agendamento; a unidade na Av. César Abraão, 209, em Osasco, também recebe quem prefere levar e retirar pessoalmente. Esta página orienta pedidos de quem está no bairro: a Inovata não tem filial no Santo Antônio."
+  ],
+  "planningTitle": "Cobertores e mantas prontos para o frio no Santo Antônio",
+  "relatedArticleSlugs": [
+   "como-lavar-cobertores-e-mantas-osasco",
+   "lavagem-de-edredons-em-osasco-guia-completo"
+  ],
+  "slug": "osasco-santo-antonio"
  }
 ]
